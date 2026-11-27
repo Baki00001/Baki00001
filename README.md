@@ -12,7 +12,7 @@
 
 ### 📝 About Me
 
-<img align="right" width="220" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW54Z3p6a2R3b3Z4b3Z4b3Z4b3Z4b3Z4b3Z4b3Z4b3Z4/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Side aesthetic graphic" />
+<img align="right" width="220" src="https://i.pinimg.com/originals/e1/51/a8/e151a8da3c623539a0056098df3532e5.gif" alt="Side aesthetic graphic" />
 
 Baki00001, here — focused on software development and building meaningful projects.
 
